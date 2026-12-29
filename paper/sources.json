@@ -1,0 +1,323 @@
+{
+  "posts": [
+    {
+      "post_id": 1,
+      "file": "001.html",
+      "title": "주가지수 수익률 통계량 분석",
+      "topic": "Daily, weekly, and monthly return distributions and downside risk across Korean and US equity indices",
+      "keywords": [
+        "Equity indices",
+        "Log returns",
+        "Volatility",
+        "Maximum drawdown",
+        "Expected shortfall",
+        "Normality tests"
+      ],
+      "data": [
+        "S&P 500 closing level",
+        "Nasdaq Composite closing level",
+        "Dow Jones Industrial Average closing level",
+        "KOSPI closing level",
+        "KOSPI 200 closing level",
+        "KOSDAQ closing level"
+      ]
+    },
+    {
+      "post_id": 2,
+      "file": "002.html",
+      "title": "미국 10년 국채금리 분석",
+      "topic": "US 10-year Treasury yields across interest rate regimes and estimates based on nominal GDP growth and short-term yields",
+      "keywords": [
+        "US Treasuries",
+        "Long-term interest rates",
+        "Interest rate regimes",
+        "Yield forecasting",
+        "Autocorrelation",
+        "ARCH test"
+      ],
+      "data": [
+        "US 10-year Treasury yield",
+        "US 1-year Treasury yield",
+        "US nominal GDP"
+      ]
+    },
+    {
+      "post_id": 3,
+      "file": "003.html",
+      "title": "한국 CPI YoY 평활화",
+      "topic": "How smoothing methods affect the timing of turning points in Korean consumer price inflation",
+      "keywords": [
+        "Inflation",
+        "Year-over-year change",
+        "Moving average",
+        "Exponential moving average",
+        "One-sided Hodrick-Prescott filter",
+        "Trend reversals"
+      ],
+      "data": [
+        "Year-over-year change in the Korean Consumer Price Index (CPI)"
+      ]
+    },
+    {
+      "post_id": 4,
+      "file": "004.html",
+      "title": "한국 Investment Clock",
+      "topic": "Stock, bond, and cash returns across growth and inflation regimes in Korea",
+      "keywords": [
+        "Investment Clock",
+        "Composite leading indicator",
+        "Inflation",
+        "Exponential moving average",
+        "Regime transitions",
+        "Asset allocation"
+      ],
+      "data": [
+        "OECD Composite Leading Indicator (CLI) for Korea",
+        "Year-over-year change in the Korean Consumer Price Index (CPI)",
+        "KOSPI month-end closing level",
+        "5-year Korea Treasury Bond yield at month-end",
+        "Bank of Korea Base Rate"
+      ]
+    },
+    {
+      "post_id": 5,
+      "file": "005.html",
+      "title": "물가지수 시계열 비교",
+      "topic": "Relationships among Korean price indices and a cross-country comparison of headline and core inflation",
+      "keywords": [
+        "Consumer prices",
+        "Core inflation",
+        "Producer prices",
+        "Import prices",
+        "Correlation",
+        "Stationarity tests"
+      ],
+      "data": [
+        "Korean Consumer Price Index (CPI)",
+        "Korean CPI excluding agricultural products and petroleum products",
+        "Korean CPI excluding food and energy",
+        "Korean Producer Price Index (PPI)",
+        "Korean Import Price Index (KRW basis)",
+        "Korean GDP deflator",
+        "Bank of Korea Base Rate",
+        "Dubai crude oil price",
+        "Consumer price inflation in the US, euro area, Japan, and UK",
+        "Core inflation in the US, euro area, Japan, and UK"
+      ]
+    },
+    {
+      "post_id": 6,
+      "file": "006.html",
+      "title": "SpireNet",
+      "topic": "Asynchronous experience collection and PPO training for a Slay the Spire 2 agent",
+      "keywords": [
+        "SpireNet",
+        "Slay the Spire 2",
+        "Reinforcement learning",
+        "PPO",
+        "Curriculum learning",
+        "Knowledge distillation"
+      ],
+      "data": [
+        "Slay the Spire 2 gameplay logs",
+        "Change in floor number",
+        "Elite and boss defeat records",
+        "Character health as a fraction of maximum health",
+        "Game outcomes"
+      ]
+    },
+    {
+      "post_id": 8,
+      "file": "008.html",
+      "title": "코스피 코스닥 YTM",
+      "topic": "Year-to-date returns of KOSPI and KOSDAQ stocks by index membership and industry",
+      "keywords": [
+        "KOSPI 200",
+        "KOSDAQ 150",
+        "Year-to-date returns",
+        "Market capitalization weighting",
+        "Heatmap",
+        "Box plot"
+      ],
+      "data": [
+        "Individual stock prices on the KOSPI and KOSDAQ markets",
+        "Beginning-of-year market capitalization by stock",
+        "Industry classification by stock",
+        "KOSPI 200 constituents",
+        "KOSDAQ 150 constituents",
+        "KOSPI 200 Index",
+        "KOSDAQ 150 Index"
+      ]
+    },
+    {
+      "post_id": 9,
+      "file": "009.html",
+      "title": "은행·증권·보험",
+      "topic": "Quarterly operating performance and capital adequacy of leading Korean banks, securities firms, and insurers",
+      "keywords": [
+        "Banking",
+        "Securities firms",
+        "Insurance",
+        "Profitability",
+        "Capital adequacy",
+        "Quarterly earnings"
+      ],
+      "data": [
+        "Market capitalization by stock",
+        "Operating profit",
+        "Net income",
+        "Net interest income",
+        "Credit loss expenses",
+        "Net interest margin (NIM)",
+        "Common Equity Tier 1 (CET1) ratio",
+        "Net fee and commission income",
+        "Brokerage commissions",
+        "Net capital ratio",
+        "Insurance service result",
+        "Investment income or loss",
+        "Contractual service margin (CSM)",
+        "Solvency ratio"
+      ]
+    },
+    {
+      "post_id": 10,
+      "file": "010.html",
+      "title": "업종별 상관",
+      "topic": "Correlations within and across Korean equity industries and changes in each industry's correlation with the KOSPI",
+      "keywords": [
+        "Industry classification",
+        "Weekly returns",
+        "Residual correlation",
+        "Within-industry cohesion",
+        "Rolling correlation"
+      ],
+      "data": [
+        "Weekly returns of individual Korean stocks",
+        "Industry classification by stock",
+        "Weekly industry returns",
+        "KOSPI daily closing level",
+        "KOSPI weekly returns"
+      ]
+    },
+    {
+      "post_id": 11,
+      "file": "011.html",
+      "title": "반도체 관련 업종 상관",
+      "topic": "Stock return correlations and market capitalization trends by business segment in the Korean semiconductor supply chain",
+      "keywords": [
+        "Semiconductors",
+        "Supply chain",
+        "Business classification",
+        "Residual correlation",
+        "Rolling correlation",
+        "Market capitalization"
+      ],
+      "data": [
+        "Semiconductor ETF holdings",
+        "Semiconductor company lists from brokerage research reports",
+        "Business overview sections of annual reports",
+        "Business classification of semiconductor companies",
+        "Weekly returns by stock",
+        "Market capitalization by stock",
+        "KOSPI weekly returns",
+        "Total KOSPI market capitalization"
+      ]
+    },
+    {
+      "post_id": 12,
+      "file": "012.html",
+      "title": "로봇 관련 업종 상관",
+      "topic": "Stock return correlations within and across Korean robotics segments and trends in segment market capitalization",
+      "keywords": [
+        "Robotics",
+        "Robot components",
+        "Industrial automation",
+        "Residual correlation",
+        "Block bootstrap",
+        "Rolling correlation"
+      ],
+      "data": [
+        "Business classification of robotics companies",
+        "Weekly returns of robotics stocks",
+        "Market capitalization of robotics stocks",
+        "KOSPI weekly returns",
+        "Total KOSPI market capitalization"
+      ]
+    },
+    {
+      "post_id": 13,
+      "file": "013.html",
+      "title": "종목 수익률 분포",
+      "topic": "Daily, weekly, and monthly distributions of raw and benchmark-relative returns for KOSPI 200 and KOSDAQ 150 constituents",
+      "keywords": [
+        "KOSPI 200",
+        "KOSDAQ 150",
+        "Excess returns",
+        "Normal distribution",
+        "Q-Q plot",
+        "Tail risk"
+      ],
+      "data": [
+        "Historical KOSPI 200 membership",
+        "Historical KOSDAQ 150 membership",
+        "Daily, weekly, and monthly returns by constituent",
+        "Daily, weekly, and monthly KOSPI 200 returns",
+        "Daily, weekly, and monthly KOSDAQ 150 returns"
+      ]
+    },
+    {
+      "post_id": 14,
+      "file": "014.html",
+      "title": "기술적 지표의 거래 성과",
+      "topic": "Trade returns and holding periods for breakout trend following and RSI mean reversion strategies",
+      "keywords": [
+        "Trend following",
+        "Mean reversion",
+        "Price breakout",
+        "RSI",
+        "Holding period",
+        "Backtesting"
+      ],
+      "data": [
+        "Daily open, high, low, and close prices by stock",
+        "Highest price over the previous 252 trading days",
+        "Lowest price over the previous 30 trading days",
+        "14-day Relative Strength Index (RSI)",
+        "Trade execution records",
+        "Holding period",
+        "Return per trade",
+        "Maximum unrealized gain and loss as a percentage of entry price"
+      ]
+    },
+    {
+      "post_id": 15,
+      "file": "015.html",
+      "title": "한국은행의 주요 업무",
+      "topic": "How the Bank of Korea compiles economic statistics, sets and implements the Base Rate, issues currency, and settles interbank payments",
+      "keywords": [
+        "Bank of Korea",
+        "Central banking",
+        "Monetary Policy Board",
+        "Inflation targeting",
+        "Open market operations",
+        "Payment and settlement systems"
+      ],
+      "data": [
+        "List of economic statistics compiled by the Bank of Korea",
+        "Bank of Korea Base Rate",
+        "Consumer price inflation",
+        "Inflation excluding food and energy",
+        "Inflation expectations",
+        "Real GDP",
+        "Private consumption",
+        "Facilities investment",
+        "Exports",
+        "Employment",
+        "Household loans",
+        "Housing prices",
+        "Loan delinquency rate",
+        "Corporate bond yield spread over Korea Treasury Bonds"
+      ]
+    }
+  ]
+}
