@@ -318,6 +318,42 @@
         "Loan delinquency rate",
         "Corporate bond yield spread over Korea Treasury Bonds"
       ]
+    },
+    {
+      "post_id": 16,
+      "file": "016.html",
+      "title": "한국은행 5대 국민경제통계의 지표 구성",
+      "topic": "Components, release schedules, and key indicators of Korea's five major national economic statistics",
+      "keywords": [
+        "Bank of Korea",
+        "National accounts",
+        "National income",
+        "Input-output analysis",
+        "Flow of funds",
+        "Balance of payments",
+        "National balance sheet"
+      ],
+      "data": [
+        "Gross domestic product (GDP) by production, income, and expenditure",
+        "Gross national income (GNI)",
+        "GDP deflator",
+        "Gross saving rate",
+        "Gross domestic investment rate",
+        "Supply and use tables",
+        "Input-output tables",
+        "Employment tables",
+        "Output, value added, and import multipliers",
+        "Employment multiplier",
+        "Financial transactions by institutional sector",
+        "Financial assets and liabilities by institutional sector",
+        "Current account balance",
+        "Capital account balance",
+        "Financial account transactions",
+        "Non-financial assets",
+        "Net financial assets",
+        "National net worth",
+        "Changes in national net worth by contributing factor"
+      ]
     }
   ]
 }
