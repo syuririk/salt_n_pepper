@@ -127,8 +127,8 @@
       ]
     },
     {
-      "post_id": 8,
-      "file": "008.html",
+      "post_id": 7,
+      "file": "007.html",
       "title": "코스피 코스닥 YTM",
       "topic": "Year-to-date returns of KOSPI and KOSDAQ stocks by index membership and industry",
       "keywords": [
@@ -150,8 +150,8 @@
       ]
     },
     {
-      "post_id": 9,
-      "file": "009.html",
+      "post_id": 8,
+      "file": "008.html",
       "title": "은행·증권·보험",
       "topic": "Quarterly operating performance and capital adequacy of leading Korean banks, securities firms, and insurers",
       "keywords": [
@@ -180,8 +180,8 @@
       ]
     },
     {
-      "post_id": 10,
-      "file": "010.html",
+      "post_id": 9,
+      "file": "009.html",
       "title": "업종별 상관",
       "topic": "Correlations within and across Korean equity industries and changes in each industry's correlation with the KOSPI",
       "keywords": [
@@ -200,8 +200,8 @@
       ]
     },
     {
-      "post_id": 11,
-      "file": "011.html",
+      "post_id": 10,
+      "file": "010.html",
       "title": "반도체 관련 업종 상관",
       "topic": "Stock return correlations and market capitalization trends by business segment in the Korean semiconductor supply chain",
       "keywords": [
@@ -224,8 +224,8 @@
       ]
     },
     {
-      "post_id": 12,
-      "file": "012.html",
+      "post_id": 11,
+      "file": "011.html",
       "title": "로봇 관련 업종 상관",
       "topic": "Stock return correlations within and across Korean robotics segments and trends in segment market capitalization",
       "keywords": [
@@ -245,8 +245,8 @@
       ]
     },
     {
-      "post_id": 13,
-      "file": "013.html",
+      "post_id": 12,
+      "file": "012.html",
       "title": "종목 수익률 분포",
       "topic": "Daily, weekly, and monthly distributions of raw and benchmark-relative returns for KOSPI 200 and KOSDAQ 150 constituents",
       "keywords": [
@@ -266,8 +266,8 @@
       ]
     },
     {
-      "post_id": 14,
-      "file": "014.html",
+      "post_id": 13,
+      "file": "013.html",
       "title": "기술적 지표의 거래 성과",
       "topic": "Trade returns and holding periods for breakout trend following and RSI mean reversion strategies",
       "keywords": [
@@ -290,8 +290,8 @@
       ]
     },
     {
-      "post_id": 15,
-      "file": "015.html",
+      "post_id": 14,
+      "file": "014.html",
       "title": "한국은행의 주요 업무",
       "topic": "How the Bank of Korea compiles economic statistics, sets and implements the Base Rate, issues currency, and settles interbank payments",
       "keywords": [
@@ -320,8 +320,8 @@
       ]
     },
     {
-      "post_id": 16,
-      "file": "016.html",
+      "post_id": 15,
+      "file": "015.html",
       "title": "한국은행 5대 국민경제통계의 지표 구성",
       "topic": "Components, release schedules, and key indicators of Korea's five major national economic statistics",
       "keywords": [

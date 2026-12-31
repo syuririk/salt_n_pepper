@@ -2,6 +2,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/index.html
 !/paper/
 /paper/*
 !/paper/sources.json
